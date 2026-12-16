@@ -1,21 +1,52 @@
-MIT License
+Telos Tutor Personal Study License 1.0
+Copyright © 2026 Ren Yu. All rights reserved except as provided below.
 
-Copyright (c) 2026 Ren Yu
+Personal study
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Ren Yu grants you a free, nonexclusive, nontransferable license to download,
+copy, back up and privately adapt this edition of Telos Tutor for your own
+noncommercial learning. You may use it across your devices and keep a private
+copy with your progress record. Keep this notice and these terms with copies
+of the tutor, including private adaptations.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may upload the tutor to a private chat or private AI assistant, including
+ChatGPT or Claude, and allow the provider to process and store it as needed
+for your own study. Keep access to that assistant and its files private.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Sharing
+
+Share the official link at https://github.com/ryution/telos-tutor.
+You may share your own notes, answers, progress records and study materials
+so long as they do not reproduce substantial parts of the tutor instructions.
+This license gives the copyright holder no rights in your own work.
+
+Uses requiring separate written permission
+
+Except as otherwise permitted below, you may not do any of the following
+with the tutor, an adaptation or a substantial portion of its instructions.
+
+- Publish, redistribute, forward, sell, sublicense or give copies to others,
+  even for free.
+- Post it in a shared folder, prompt library or shared AI assistant, or
+  incorporate it into another product or service.
+- Use it to tutor others, teach a class, provide institutional access or
+  operate a business.
+- Use it to build a dataset or train, fine-tune or evaluate an AI model.
+  Ordinary private study with an AI service is expressly permitted above.
+
+For permission, open an issue at https://github.com/ryution/telos-tutor/issues
+describing the proposed use. Issues are public. Omit all student information.
+
+Scope and prior rights
+
+These terms apply to the Stage 3 edition and later editions that include
+this license, only to the extent Ren Yu controls the applicable rights.
+The MIT license remains available for material previously released under it
+through commit 0c93698e05e79d898954e16787ccb9e0903ca96c. The original notice
+is preserved in notices/Stage-2-MIT.txt. These terms do not restrict rights
+under that license, other applicable licenses, GitHub's Terms of Service
+(including permitted public repository forks), or applicable law, including
+fair use. All other rights are reserved.
+
+The tutor is provided as is, without warranties to the extent permitted by
+law. Its explanations may contain errors. No exam result is guaranteed.
