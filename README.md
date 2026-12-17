@@ -28,7 +28,9 @@ Open a new chat, tap **+** beside the message box, choose the file from your dev
 
 ## Pick up where you left off
 
-Say `Save my progress` at the end of a session. In a new private chat, attach the tutor and your progress file, then say `I'm back`. You can also ask for one file that combines both. Keep your progress private and out of GitHub issues.
+Reopen the same private chat and type `Continue`. The tutor will use the work it can see. If it needs a reminder, a few words about your last topic are enough. A new chat may have no access to your earlier work.
+
+Keep your study materials and progress out of public GitHub issues.
 
 ## Personal study license
 
